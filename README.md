@@ -4,6 +4,8 @@
 
 This Schedular segments your tasks against their allocated time and alerts you on time lapse.
 
+![Repository page with passing workflow](assets/repo-page.png)
+
 ## Installation & Setup
 
 This project uses Python's built-in `time` module, so **no external dependencies are required**.
